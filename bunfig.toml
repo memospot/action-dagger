@@ -7,7 +7,6 @@ ignoreScripts = true
 exact = true
 cache = true
 optional = true
-frozenLockfile = true
 
 [install.lockfile]
 save = true

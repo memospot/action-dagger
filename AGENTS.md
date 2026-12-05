@@ -49,7 +49,7 @@ lint → build → test
 
 ```bash
 # Install
-bun install
+bun install --frozen-lockfile
 
 # All checks (run before commit)
 bun run lint

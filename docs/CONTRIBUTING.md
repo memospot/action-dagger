@@ -9,7 +9,7 @@
 ```bash
 git clone https://github.com/memospot/action-dagger.git
 cd action-dagger
-bun install
+bun install --frozen-lockfile
 ```
 
 ## Development Workflow

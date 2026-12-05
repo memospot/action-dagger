@@ -7,7 +7,7 @@ default:
 
 # Install dependencies
 install:
-    bun install
+    bun install --frozen-lockfile
 
 # Run in development mode (watch)
 dev:
